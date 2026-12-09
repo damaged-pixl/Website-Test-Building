@@ -54,7 +54,8 @@ body
       .menu-toggle--open .menu-toggle__bar3 {
         transform: translate(0, -7px) rotate(45deg);
       }
-section
+
+div
       {
         background-color: #BACBA9;
         padding-left: 10px;
@@ -63,3 +64,10 @@ section
         padding-bottom: 1px;
       }
 
+img
+{
+  border-radius: 10px;
+}
+
+div
+{}
